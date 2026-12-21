@@ -6,6 +6,10 @@
     "filament_id": "M3DRPDPLA+",
     "setting_id": "RPLA+",
     "instantiation": "true",
+    "compatible_printers": [
+        "Pratham Rapid 3.0 Nozzle 0.4",
+        "Pratham Rapid 3.0 Nozzle 0.5"
+    ],
     "filament_type": ["PLA"],
     "filament_vendor": ["Make3d"],
 

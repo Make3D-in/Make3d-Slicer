@@ -14,7 +14,7 @@
     "gcode_flavor": "marlin",
     "thumbnails": ["300x300"],
     "thumbnails_format": "PNG",
-    "use_relative_e_distances": "1",
+    "use_relative_e_distances": "0",
     "time_cost": "300",
     "extruder_offset": ["0x0"],
 
@@ -40,7 +40,7 @@
     "machine_start_gcode": "G21        ;metric values\nG90        ;absolute positioning\nM82        ;set extruder to absolute mode\nM107       ;start with the fan off\nG28  ;move to origin of printer\nG29\nM500\nG1 Z15.0 F{travel_speed} ;move the platform down 15mm\nG28 X0 Y0 ;move X/Y to min endstops\nG92 E0                  ;zero the extruded length\nG1 F200 E5              ;extrude 10mm of feed stock\nG92 E0                  ;zero the extruded length again\nG1 F{travel_speed}\n;Put printing message on LCD screen\nM117 Printing...",
     "machine_end_gcode": "G91            ; Set machine to relative position mode\nG1 Z2 F300     ; Drop Z by 2mm\nG90            ; Set machine to absolute mode\n\nG1 X0 Y0 F3000 ; Move to corner safely\n\nM104 S0        ; Turn off extruder\nM140 S0        ; Turn off bed\n\nM84            ; Disable Motor",
     "layer_change_gcode": ";AFTER_LAYER_CHANGE\n;[layer_z]",
-    "before_layer_change_gcode": ";BEFORE_LAYER_CHANGE\n;[layer_z]\nG92 E0\n",
+    "before_layer_change_gcode": ";BEFORE_LAYER_CHANGE\n;[layer_z]\n",
     "machine_pause_gcode": "M600",
     "change_filament_gcode": "",
 

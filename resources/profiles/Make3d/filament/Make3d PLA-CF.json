@@ -6,6 +6,7 @@
     "filament_id": "M3DPLACF",
     "setting_id": "PLACF",
     "instantiation": "true",
+    "compatible_printers": [],
     "filament_type": ["PLA-CF"],
     "filament_vendor": ["Make3d"],
 
