@@ -77,7 +77,7 @@
    
     
 
-    "retract_lift_enforce": ["0"],
+    "retract_lift_enforce": ["All Surfaces"],
     "z_hop_types": ["Auto Lift"],
     "z_hop": ["0"],
     "travel_slope": ["3"],

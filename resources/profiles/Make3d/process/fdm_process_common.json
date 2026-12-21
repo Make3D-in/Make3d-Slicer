@@ -62,7 +62,7 @@
 
     "wall_printing_order": "inner wall/outer wall/infill",
     "is_infill_first": "0",
-    "wall_direction": "auto",
+    "wall_direction": "ccw",
     "top_solid_infill_flow_ratio": "1",
     "bottom_solid_infill_flow_ratio": "1",
     "only_one_wall_top": "1",
@@ -80,7 +80,7 @@
     "thick_bridges": "0",
     "thick_internal_bridges": "1",
     "enable_extra_bridge_layer": "disabled",
-    "dont_filter_internal_bridges": "filter",
+    "dont_filter_internal_bridges": "disabled",
     "counterbore_hole_bridging": "none",
 
     "detect_overhang_wall": "1",
@@ -131,7 +131,7 @@
     "infill_combination": "0",
     "infill_combination_max_layer_height": "100",
     "detect_narrow_internal_solid_infill": "1",
-    "ensure_vertical_shell_thickness": "all",
+    "ensure_vertical_shell_thickness": "ensure_all",
 
 
 
@@ -200,7 +200,7 @@
 
     "enable_support": "0",
     "support_type": "normal(auto)",
-    "support_style": "default(grid/organic)",
+    "support_style": "default",
     "support_threshold_angle": "45",
     "raft_first_layer_density": "100%",
     "raft_first_layer_expansion": "5",
@@ -259,7 +259,7 @@
     "skirt_speed": "50",
     "draft_shield": "disabled",
 
-    "brim_type": "no-brim",
+    "brim_type": "no_brim",
     "brim_width": "5",
     "brim_object_gap": "0.1",
     "brim_ears_max_angle": "125",
